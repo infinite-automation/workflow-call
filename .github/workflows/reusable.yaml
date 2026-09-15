@@ -1,0 +1,10 @@
+name: reusable build
+on:
+  workflow_call:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build application
+        run: echo "building application"

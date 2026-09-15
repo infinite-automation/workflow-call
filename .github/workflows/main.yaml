@@ -1,0 +1,6 @@
+name: main workflow
+on:
+  push:
+jobs:
+  call-build:
+    uses: ./.github/workflows/reusable.yaml
